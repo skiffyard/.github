@@ -39,7 +39,19 @@ whose users are gone comes here.
 
 ## Decks
 
-None yet.
+| Deck | What it does |
+|---|---|
+| [`@skiffyard/clispinner`](https://github.com/skiffyard/deck-clispinner) | Terminal progress spinners in many styles, each colourable and at its own speed |
+| [`@skiffyard/d64`](https://github.com/skiffyard/deck-d64) | Read, write, create and format Commodore 1541 D64 disk images |
+| [`@skiffyard/genotf`](https://github.com/skiffyard/deck-genotf) | Genotyping file formats of the Applied Biosystems fragment-analysis software: Genotyper, GeneScan and GeneMapper documents, exported tables, OSIRIS reports |
+| [`@skiffyard/javaser`](https://github.com/skiffyard/deck-javaser) | Java Object Serialization streams (.ser) as a navigable object graph, without running Java code |
+| [`@skiffyard/mitoleaf`](https://github.com/skiffyard/deck-mitoleaf) | The mitoLEAF mitochondrial phylogeny: haplogroup tree and nearest-haplogroup lookup |
+| [`@skiffyard/steam`](https://github.com/skiffyard/deck-steam) | A friendly layer over Valve's Steam Web API |
+| [`@skiffyard/strider`](https://github.com/skiffyard/deck-strider-frequency-converter) | STRidER allele-frequency tables into a `forensicgenetics` frequency database |
+| [`@skiffyard/texttransform`](https://github.com/skiffyard/deck-texttransform) | Text transformations in printf's modifier style: case conversions, slicing, truncation |
+| [`@skiffyard/tmdb`](https://github.com/skiffyard/deck-tmdb) | A typed client for The Movie Database |
+| [`@skiffyard/virtualboxws`](https://github.com/skiffyard/deck-virtualboxws) | Oracle VirtualBox 7 through its SOAP web service: machines, power, snapshots, clones, appliances, guest properties |
+| [`@skiffyard/zmachine`](https://github.com/skiffyard/deck-zmachine) | A Z-machine interpreter: plays Infocom and Inform games, with Quetzal saves |
 
 ## Using a deck
 
