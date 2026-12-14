@@ -43,16 +43,17 @@ whose users are gone comes here.
 |--:|---|---|
 | 1 | [`@skiffyard/clispinner`](https://github.com/skiffyard/deck-clispinner) | Terminal progress spinners in many styles, each colourable and at its own speed |
 | 2 | [`@skiffyard/d64`](https://github.com/skiffyard/deck-d64) | Read, write, create and format Commodore 1541 D64 disk images |
-| 3 | [`@skiffyard/genotf`](https://github.com/skiffyard/deck-genotf) | Genotyping file formats of the Applied Biosystems fragment-analysis software: Genotyper, GeneScan and GeneMapper documents, exported tables, OSIRIS reports |
-| 4 | [`@skiffyard/gpiosysfs`](https://github.com/skiffyard/deck-gpiosysfs) | Raspberry Pi GPIO over sysfs (`/sys/class/gpio`), a drop-in for the gpio module Jennifer 0.29.0 removed |
-| 5 | [`@skiffyard/javaser`](https://github.com/skiffyard/deck-javaser) | Java Object Serialization streams (.ser) as a navigable object graph, without running Java code |
-| 6 | [`@skiffyard/mitoleaf`](https://github.com/skiffyard/deck-mitoleaf) | The mitoLEAF mitochondrial phylogeny: haplogroup tree and nearest-haplogroup lookup |
-| 7 | [`@skiffyard/steam`](https://github.com/skiffyard/deck-steam) | A friendly layer over Valve's Steam Web API |
-| 8 | [`@skiffyard/strider`](https://github.com/skiffyard/deck-strider-frequency-converter) | STRidER allele-frequency tables into a `forensicgenetics` frequency database |
-| 9 | [`@skiffyard/texttransform`](https://github.com/skiffyard/deck-texttransform) | Text transformations in printf's modifier style: case conversions, slicing, truncation |
-| 10 | [`@skiffyard/tmdb`](https://github.com/skiffyard/deck-tmdb) | A typed client for The Movie Database |
-| 11 | [`@skiffyard/virtualboxws`](https://github.com/skiffyard/deck-virtualboxws) | Oracle VirtualBox 7 through its SOAP web service: machines, power, snapshots, clones, appliances, guest properties |
-| 12 | [`@skiffyard/zmachine`](https://github.com/skiffyard/deck-zmachine) | A Z-machine interpreter: plays Infocom and Inform games, with Quetzal saves |
+| 3 | [`@skiffyard/download`](https://github.com/skiffyard/deck-download) | HTTP(S) downloads that resume, retry and fall back to mirrors, checked by sha256 or an Ed25519 signature |
+| 4 | [`@skiffyard/genotf`](https://github.com/skiffyard/deck-genotf) | Genotyping file formats of the Applied Biosystems fragment-analysis software: Genotyper, GeneScan and GeneMapper documents, exported tables, OSIRIS reports |
+| 5 | [`@skiffyard/gpiosysfs`](https://github.com/skiffyard/deck-gpiosysfs) | Raspberry Pi GPIO over sysfs (`/sys/class/gpio`), a drop-in for the gpio module Jennifer 0.29.0 removed |
+| 6 | [`@skiffyard/javaser`](https://github.com/skiffyard/deck-javaser) | Java Object Serialization streams (.ser) as a navigable object graph, without running Java code |
+| 7 | [`@skiffyard/mitoleaf`](https://github.com/skiffyard/deck-mitoleaf) | The mitoLEAF mitochondrial phylogeny: haplogroup tree and nearest-haplogroup lookup |
+| 8 | [`@skiffyard/steam`](https://github.com/skiffyard/deck-steam) | A friendly layer over Valve's Steam Web API |
+| 9 | [`@skiffyard/strider`](https://github.com/skiffyard/deck-strider-frequency-converter) | STRidER allele-frequency tables into a `forensicgenetics` frequency database |
+| 10 | [`@skiffyard/texttransform`](https://github.com/skiffyard/deck-texttransform) | Text transformations in printf's modifier style: case conversions, slicing, truncation |
+| 11 | [`@skiffyard/tmdb`](https://github.com/skiffyard/deck-tmdb) | A typed client for The Movie Database |
+| 12 | [`@skiffyard/virtualboxws`](https://github.com/skiffyard/deck-virtualboxws) | Oracle VirtualBox 7 through its SOAP web service: machines, power, snapshots, clones, appliances, guest properties |
+| 13 | [`@skiffyard/zmachine`](https://github.com/skiffyard/deck-zmachine) | A Z-machine interpreter: plays Infocom and Inform games, with Quetzal saves |
 
 ## Using a deck
 
