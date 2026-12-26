@@ -46,14 +46,19 @@ whose users are gone comes here.
 | 3 | [`@skiffyard/download`](https://github.com/skiffyard/deck-download) | HTTP(S) downloads that resume, retry and fall back to mirrors, checked by sha256 or an Ed25519 signature |
 | 4 | [`@skiffyard/genotf`](https://github.com/skiffyard/deck-genotf) | Genotyping file formats of the Applied Biosystems fragment-analysis software: Genotyper, GeneScan and GeneMapper documents, exported tables, OSIRIS reports |
 | 5 | [`@skiffyard/gpiosysfs`](https://github.com/skiffyard/deck-gpiosysfs) | Raspberry Pi GPIO over sysfs (`/sys/class/gpio`), a drop-in for the gpio module Jennifer 0.29.0 removed |
-| 6 | [`@skiffyard/javaser`](https://github.com/skiffyard/deck-javaser) | Java Object Serialization streams (.ser) as a navigable object graph, without running Java code |
-| 7 | [`@skiffyard/mitoleaf`](https://github.com/skiffyard/deck-mitoleaf) | The mitoLEAF mitochondrial phylogeny: haplogroup tree and nearest-haplogroup lookup |
-| 8 | [`@skiffyard/steam`](https://github.com/skiffyard/deck-steam) | A friendly layer over Valve's Steam Web API |
-| 9 | [`@skiffyard/strider`](https://github.com/skiffyard/deck-strider-frequency-converter) | STRidER allele-frequency tables into a `forensicgenetics` frequency database |
-| 10 | [`@skiffyard/texttransform`](https://github.com/skiffyard/deck-texttransform) | Text transformations in printf's modifier style: case conversions, slicing, truncation |
-| 11 | [`@skiffyard/tmdb`](https://github.com/skiffyard/deck-tmdb) | A typed client for The Movie Database |
-| 12 | [`@skiffyard/virtualboxws`](https://github.com/skiffyard/deck-virtualboxws) | Oracle VirtualBox 7 through its SOAP web service: machines, power, snapshots, clones, appliances, guest properties |
-| 13 | [`@skiffyard/zmachine`](https://github.com/skiffyard/deck-zmachine) | A Z-machine interpreter: plays Infocom and Inform games, with Quetzal saves |
+| 6 | [`@skiffyard/hoymiles`](https://github.com/skiffyard/deck-hoymiles) | Hoymiles DTUs and HMS-W inverters over their local port: live data and performance mode, plain or AES-GCM encrypted |
+| 7 | [`@skiffyard/javaser`](https://github.com/skiffyard/deck-javaser) | Java Object Serialization streams (.ser) as a navigable object graph, without running Java code |
+| 8 | [`@skiffyard/mitoleaf`](https://github.com/skiffyard/deck-mitoleaf) | The mitoLEAF mitochondrial phylogeny: haplogroup tree and nearest-haplogroup lookup |
+| 9 | [`@skiffyard/pdftools`](https://github.com/skiffyard/deck-pdftools) | Reading and changing existing PDFs through qpdf and poppler: info, merge, split, rotate, encrypt, text, render |
+| 10 | [`@skiffyard/slurm`](https://github.com/skiffyard/deck-slurm) | Slurm jobs on the login node or over ssh: job specs, submit, status, wait, cancel, workspaces |
+| 11 | [`@skiffyard/spotify`](https://github.com/skiffyard/deck-spotify) | A Web API client for Spotify: catalog, library, playlists and player control |
+| 12 | [`@skiffyard/steam`](https://github.com/skiffyard/deck-steam) | A friendly layer over Valve's Steam Web API |
+| 13 | [`@skiffyard/strider`](https://github.com/skiffyard/deck-strider-frequency-converter) | STRidER allele-frequency tables into a `forensicgenetics` frequency database |
+| 14 | [`@skiffyard/tesseract`](https://github.com/skiffyard/deck-tesseract) | OCR through the Tesseract command line: text, words with boxes, hOCR, ALTO, searchable PDF |
+| 15 | [`@skiffyard/texttransform`](https://github.com/skiffyard/deck-texttransform) | Text transformations in printf's modifier style: case conversions, slicing, truncation |
+| 16 | [`@skiffyard/tmdb`](https://github.com/skiffyard/deck-tmdb) | A typed client for The Movie Database |
+| 17 | [`@skiffyard/virtualboxws`](https://github.com/skiffyard/deck-virtualboxws) | Oracle VirtualBox 7 through its SOAP web service: machines, power, snapshots, clones, appliances, guest properties |
+| 18 | [`@skiffyard/zmachine`](https://github.com/skiffyard/deck-zmachine) | A Z-machine interpreter: plays Infocom and Inform games, with Quetzal saves |
 
 ## Using a deck
 
